@@ -1,50 +1,21 @@
 # Data-Analytics-Portfolio
-# DiviTrack: Intelligent Dividend & Tax Auditor
 
-**DiviTrack** is a specialized analytics dashboard built for Indian investors to track dividend income and automate tax liability estimations.
+Coursework and independent analytics projects completed during my MBA in Business Analytics at CHRIST (Deemed to be University), Bengaluru, and in my own time. The work focuses on SQL, Python, exploratory analysis and financial analytics.
 
-Unlike standard portfolio trackers, it features a **Compliance Engine** that automatically applies Indian Tax Deducted at Source (TDS) logic (Section 194) and allows investors to toggle between **Calendar Year** (performance view) and **Financial Year** (tax filing view).
+| Folder | Project | Type |
+| --- | --- | --- |
+| 01_DiviTrack_Dividend_Analytics | DiviTrack: dividend income and TDS tracker (Streamlit) | Independent project |
+| 02_FreedomCalc_FIRE_Simulator | FreedomCalc: Monte Carlo FIRE simulator | Independent project |
+| Motorcycle-Revenue-Audit | Revenue audit using SQL | Coursework, guided exercise |
+| Avocado-Supply-Chain-Python | Supply and price analysis | Coursework, guided exercise |
+| Project_11_Industrial_Product_Demand_Forecasting_Completed.ipynb | Industrial product demand forecasting | ISI Kolkata Autumn Internship 2026 |
 
-🔗 **Live Demo:** [https://data-analytics-portfolio-dejuau9q8zexweqq39pxe2.streamlit.app/]
+Several notebooks are guided exercises completed as part of coursework. They are included for practice and reference, not presented as original end-to-end analyses.
 
----
+## Tools
 
-###  Key Features
+Python, pandas, SQL, Streamlit, Jupyter Notebook.
 
-*  Auto-TDS Compliance Engine:
-    * Automatically detects if aggregate dividends from a single company exceed **₹5,000** in a Financial Year.
-    * Applies **10% TDS** only to eligible transactions, removing manual guesswork.
-* "Time Machine" Architecture:
-    * **Dual-Timeline Support:** Instantly switch between **Calendar Year** (Jan-Dec) and **Financial Year** (Apr-Mar) without reloading data.
-    * **Quarterly Drill-Down:** Filter by specific quarters (e.g., *Q3 FY24-25*) to audit granular earnings.
-*  Asset Support:
-    * Supports **Stocks**, **REITs**, and **InvITs** (e.g., Embassy, PowerGrid InvIT).
-    * Real-time data fetching via Yahoo Finance API with intelligent caching to prevent rate limits.
-*  Privacy-First:
-    * **Zero-Database:** All data is processed locally in RAM (Session State).
-    * **No Storage:** Closing the tab wipes all portfolio data instantly.
+## Author
 
-### Tech Stack
-* **Frontend:** Streamlit
-* **Financial Data:** yfinance (Yahoo Finance API)
-* **Data Processing:** Pandas & NumPy
-* **Caching:** Streamlit Native Caching (TTL)
-
-###  How to Run Locally
-
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/yourusername/Data-Analytics-Portfolio.git](https://github.com/yourusername/Data-Analytics-Portfolio.git)
-    ```
-2.  **Install dependencies:**
-    ```bash
-    pip install streamlit yfinance pandas
-    ```
-3.  **Run the app:**
-    ```bash
-    streamlit run app.py
-    ```
-
----
-*Disclaimer: This tool is for estimation purposes only. Please verify all data with your Form 26AS.*
- Linkedin: https://www.linkedin.com/in/kevin-joseph-in/
+Kevin Joseph. [LinkedIn](https://www.linkedin.com/in/kevin-joseph-in/) | [Portfolio](https://somebeing2.github.io/)
