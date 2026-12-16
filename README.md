@@ -1,30 +1,33 @@
 # Professional Analytics and Data Science Portfolio
 
-Collection of analytics, predictive modeling, business intelligence, and data engineering projects. Work completed during MBA in Business Analytics, internships, and independent study. Focus on translating business problems into measurable analytical solutions.
+Selected end-to-end projects in predictive modeling, business intelligence, data engineering, and applied analytics. Mini and coursework projects are grouped under mini-projects.
 
-## Projects
+## Main Projects
 
-| Folder | Project | Type | Key Skills |
-| --- | --- | --- | --- |
-| 01_DiviTrack_Dividend_Analytics | Dividend income and TDS tracker | Independent Streamlit app | Python, pandas, finance |
-| 02_FreedomCalc_FIRE_Simulator | Monte Carlo FIRE simulator | Independent Streamlit app | Simulation, personal finance |
-| 03_telco_churn_prediction | End-to-end telecom customer churn prediction | Predictive ML + Streamlit | XGBoost, LightGBM, evaluation, pipelines |
-| 04_retail_analytics_dashboard | Retail sales BI dashboard | Analyst dashboard | Streamlit, Plotly, DuckDB SQL, KPIs |
-| 05_retail_data_pipeline | ETL and star schema pipeline | Data engineering | DuckDB, data quality, dimensional modeling |
-| 06_heroval_property_valuation | Digital property valuation and underwriting risk engine | Hackathon analytics (Hero Housing) | LightGBM, conformal prediction, geospatial, SHAP |
-| Motorcycle-Revenue-Audit | Revenue audit using SQL | Coursework | SQL |
-| Avocado-Supply-Chain-Python | Supply and price analysis | Coursework | Python, EDA |
-| Project_11_Industrial_Product_Demand_Forecasting_Completed.ipynb | Industrial demand forecasting | ISI Kolkata internship | Time series, Random Forest, MLP |
+| Folder | Project | Focus |
+| --- | --- | --- |
+| heroval-property-valuation | Digital Property Valuation and Underwriting Risk Engine | Predictive ML, conformal prediction, geospatial, Streamlit + FastAPI |
+| telco-churn-prediction | Telecom Customer Churn Prediction | End-to-end supervised ML, model comparison, Streamlit scorer |
+| retail-analytics-dashboard | Retail Sales Analytics Dashboard | BI KPIs, interactive filters, Plotly, DuckDB SQL |
+| retail-data-pipeline | Retail ETL and Star Schema Pipeline | Data engineering, transformations, data quality checks |
+| industrial-demand-forecasting | Industrial Product Demand Forecasting | Time-series feature engineering, forecasting models (internship) |
 
-Several items are guided exercises or coursework included for practice. Original end-to-end work is highlighted in the newer folders.
+## Mini and Coursework Projects
+
+Located in the `mini-projects/` folder:
+
+- DiviTrack Dividend Analytics (Streamlit)
+- FreedomCalc FIRE Simulator (Streamlit)
+- Avocado Supply Chain Analysis
+- Motorcycle Revenue Audit (SQL)
 
 ## How to Explore
 
-Each project folder contains its own README with problem statement, approach, results, and run instructions. Clone the repository and navigate into the folder of interest.
+Open any main project folder. Each contains its own README with problem statement, approach, results, and run instructions.
 
-## Tools and Skills
+## Tools
 
-Python (pandas, scikit-learn, XGBoost, LightGBM, Streamlit, DuckDB), SQL (advanced queries, star schema), model evaluation, business intelligence dashboards, data pipelines, feature engineering, explainability (SHAP), geospatial and conformal prediction techniques.
+Python (pandas, scikit-learn, XGBoost, LightGBM, Streamlit, DuckDB), SQL, model evaluation, feature engineering, explainability, geospatial techniques.
 
 ## Author
 
