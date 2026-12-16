@@ -1,34 +1,26 @@
 # Professional Analytics and Data Science Portfolio
 
-Selected end-to-end projects in predictive modeling, business intelligence, data engineering, and applied analytics. Mini and coursework projects are grouped under mini-projects.
+End-to-end projects spanning predictive modeling, advanced analytics, business intelligence, and data engineering. Emphasis on rigorous evaluation, business impact, and production-style implementation.
 
-## Main Projects
+## Featured Projects
 
-| Folder | Project | Focus |
+| Project | Description | Techniques |
 | --- | --- | --- |
-| heroval-property-valuation | Digital Property Valuation and Underwriting Risk Engine | Predictive ML, conformal prediction, geospatial, Streamlit + FastAPI |
-| telco-churn-prediction | Telecom Customer Churn Prediction | End-to-end supervised ML, model comparison, Streamlit scorer |
-| retail-analytics-dashboard | Retail Sales Analytics Dashboard | BI KPIs, interactive filters, Plotly, DuckDB SQL |
-| retail-data-pipeline | Retail ETL and Star Schema Pipeline | Data engineering, transformations, data quality checks |
-| industrial-demand-forecasting | Industrial Product Demand Forecasting | Time-series feature engineering, forecasting models (internship) |
+| [heroval-property-valuation](heroval-property-valuation) | Digital property valuation and underwriting engine for Indian housing finance | LightGBM, inductive conformal prediction, geospatial features (H3), satellite-derived indices, SHAP-style attribution, Streamlit + FastAPI |
+| [telco-churn-prediction](telco-churn-prediction) | Customer churn prediction with full pipeline and interactive scorer | Feature engineering, XGBoost/LightGBM comparison, ROC-AUC/PR-AUC, calibration, SHAP, Streamlit |
+| [retail-analytics-dashboard](retail-analytics-dashboard) | Interactive retail sales BI dashboard | Advanced SQL (DuckDB), cohort and trend analysis, KPI design, Plotly, actionable recommendations |
+| [retail-data-pipeline](retail-data-pipeline) | Production-style ETL to star schema with quality gates | Dimensional modeling, data quality checks, incremental logic patterns, DuckDB |
+| [industrial-demand-forecasting](industrial-demand-forecasting) | Industrial product demand forecasting | Time-series aggregation, lag/rolling features, outlier treatment, multi-model evaluation |
 
 ## Mini and Coursework Projects
 
-Located in the `mini-projects/` folder:
+Grouped under [mini-projects](mini-projects) for reference. Primary portfolio work is in the featured projects above.
 
-- DiviTrack Dividend Analytics (Streamlit)
-- FreedomCalc FIRE Simulator (Streamlit)
-- Avocado Supply Chain Analysis
-- Motorcycle Revenue Audit (SQL)
+## Skills Demonstrated
 
-## How to Explore
-
-Open any main project folder. Each contains its own README with problem statement, approach, results, and run instructions.
-
-## Tools
-
-Python (pandas, scikit-learn, XGBoost, LightGBM, Streamlit, DuckDB), SQL, model evaluation, feature engineering, explainability, geospatial techniques.
+Supervised learning pipelines, model evaluation beyond accuracy, uncertainty quantification (conformal prediction), explainability, geospatial analytics, dimensional modeling, interactive dashboards, and business-oriented storytelling.
 
 ## Author
 
-Kevin Joseph. [LinkedIn](https://www.linkedin.com/in/kevin-joseph-in/) | [Portfolio](https://somebeing2.github.io/)
+Kevin Joseph  
+[LinkedIn](https://www.linkedin.com/in/kevin-joseph-in/) | [Portfolio site](https://somebeing2.github.io/)

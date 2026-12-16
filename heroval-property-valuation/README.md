@@ -1,35 +1,39 @@
-# HeroVal-AI: Digital Property Valuation & Underwriting Risk Engine
+# HeroVal-AI: Digital Property Valuation and Underwriting Risk Engine
 
-Hackathon submission for the Hero Housing Fintech Challenge (Problem Statement 1: AI-Powered Digital Property Valuation Engine for India).
+Advanced multi-modal Automated Valuation Model built for the Hero Housing Fintech Challenge. Combines hierarchical spatial modeling, inductive conformal prediction for guaranteed coverage, geospatial features, and a full underwriting decision engine.
 
-In Indian retail housing finance, collateral valuation is one of the slowest and most expensive bottlenecks. Physical field appraisals take 3 to 7 business days and cost 1,500 to 3,500 rupees per file.
+## Business Context
 
-HeroVal-AI is a multi-modal geospatial Automated Valuation Model that fuses registration deeds, municipal circle rates, satellite imagery features, OpenStreetMap road networks, and inductive conformal prediction for 90 percent confidence bounds.
+Physical property appraisals in Indian retail housing finance are slow (3–7 days) and expensive. An accurate, auditable digital valuation with calibrated uncertainty enables straight-through processing for low-risk cases while flagging high-risk files for human review.
 
-## Key Results (hackathon synthetic dataset)
+## Approach
 
-- Median Absolute Percentage Error: 4.61 percent (versus higher portal and circle-rate baselines)
-- P10 precision (within 10 percent): 83.28 percent
-- Inference latency under 100 milliseconds
-- 90 percent conformal coverage
+- Synthetic multi-city transaction generator reflecting Indian micro-markets.
+- Hierarchical spatial LightGBM with H3 hexagonal indexing and neighborhood comps.
+- Satellite-derived features (NDVI, density, rooftop grade) and infrastructure metrics (road width, metro distance).
+- Inductive conformal prediction for distribution-free 90% prediction intervals.
+- Explainability via factor attribution (TreeSHAP-style waterfall in rupees).
+- Tri-track underwriting engine (Green/Amber/Red) with LTV recommendations and TAT estimates.
+- Dual interface: Streamlit application and FastAPI service.
 
-## Structure
+## Key Results (hackathon evaluation)
 
-- streamlit_app.py: main interactive application
-- train_model.py: data generation, LightGBM training, conformal calibration
-- app/: FastAPI backend and engine
-- models/: calibration JSON and sample data (run train_model.py to regenerate the LightGBM binary)
-- tests/: unit tests
+- Median Absolute Percentage Error: 4.61%
+- P10 precision: 83.3%
+- Empirical 90% conformal coverage achieved
+- Sub-100 ms inference
 
 ## Run
 
 ```bash
 cd heroval-property-valuation
 pip install -r requirements.txt
-python train_model.py          # generates model and calibration artifacts
+python train_model.py
 streamlit run streamlit_app.py
 ```
 
-Alternative: uvicorn app.main:app --reload
+This folder contains a complete, runnable structure. Execute training to regenerate model artifacts.
 
-This is a complete working copy of the original heroval-engine repository, restructured for the portfolio.
+## Advanced Elements
+
+Uncertainty quantification with conformal prediction, geospatial hierarchy, multi-modal feature fusion, business-rule underwriting layer, and dual serving interfaces.
