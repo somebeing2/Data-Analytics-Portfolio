@@ -1,26 +1,25 @@
 # Professional Analytics and Data Science Portfolio
 
-End-to-end projects spanning predictive modeling, advanced analytics, business intelligence, and data engineering. Emphasis on rigorous evaluation, business impact, and production-style implementation.
+End-to-end projects in predictive modeling, advanced analytics, business intelligence, and data engineering.
 
 ## Featured Projects
 
-| Project | Description | Techniques |
-| --- | --- | --- |
-| [heroval-property-valuation](heroval-property-valuation) | Digital property valuation and underwriting engine for Indian housing finance | LightGBM, inductive conformal prediction, geospatial features (H3), satellite-derived indices, SHAP-style attribution, Streamlit + FastAPI |
-| [telco-churn-prediction](telco-churn-prediction) | Customer churn prediction with full pipeline and interactive scorer | Feature engineering, XGBoost/LightGBM comparison, ROC-AUC/PR-AUC, calibration, SHAP, Streamlit |
-| [retail-analytics-dashboard](retail-analytics-dashboard) | Interactive retail sales BI dashboard | Advanced SQL (DuckDB), cohort and trend analysis, KPI design, Plotly, actionable recommendations |
-| [retail-data-pipeline](retail-data-pipeline) | Production-style ETL to star schema with quality gates | Dimensional modeling, data quality checks, incremental logic patterns, DuckDB |
-| [industrial-demand-forecasting](industrial-demand-forecasting) | Industrial product demand forecasting | Time-series aggregation, lag/rolling features, outlier treatment, multi-model evaluation |
+| Folder | Project |
+| --- | --- |
+| heroval-property-valuation | Digital property valuation and underwriting engine (Hero Housing challenge) |
+| telco-churn-prediction | Telecom customer churn prediction with full pipeline and Streamlit scorer |
+| retail-analytics-dashboard | Interactive retail sales BI dashboard |
+| retail-data-pipeline | ETL to star schema with data quality checks |
+| industrial-demand-forecasting | Industrial product demand forecasting (internship) |
 
-## Mini and Coursework Projects
+## Mini Projects
 
-Grouped under [mini-projects](mini-projects) for reference. Primary portfolio work is in the featured projects above.
+All smaller and coursework items are under the `mini-projects/` folder.
 
-## Skills Demonstrated
+## Organization Notes
 
-Supervised learning pipelines, model evaluation beyond accuracy, uncertainty quantification (conformal prediction), explainability, geospatial analytics, dimensional modeling, interactive dashboards, and business-oriented storytelling.
+The root contains only the featured project folders, `mini-projects/`, LICENSE, and this README. Older numbered folders and loose files from earlier organization can be deleted; their content has been consolidated here.
 
 ## Author
 
-Kevin Joseph  
-[LinkedIn](https://www.linkedin.com/in/kevin-joseph-in/) | [Portfolio site](https://somebeing2.github.io/)
+Kevin Joseph. [LinkedIn](https://www.linkedin.com/in/kevin-joseph-in/) | [Portfolio](https://somebeing2.github.io/)

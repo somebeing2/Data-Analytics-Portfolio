@@ -1,9 +1,9 @@
 # Industrial Product Demand Forecasting
 
-Internship project (ISI Kolkata / IDEAS Autumn Internship Program 2026).
+Internship project from the IDEAS / ISI Kolkata Autumn Internship Program 2026.
 
-Time-series demand forecasting on the Historical Product Demand dataset. Covers data cleaning, aggregation to daily series, lag and rolling features, outlier handling, and model evaluation.
+Full notebook: `industrial_demand_forecasting.ipynb` (moved and renamed from the earlier Project_11 file).
 
-Original notebook: Project_11_Industrial_Product_Demand_Forecasting_Completed.ipynb (renamed and documented here).
+Covers data loading and cleaning, daily aggregation, lag and rolling features, outlier handling with Z-score, and forecasting model evaluation.
 
-This project demonstrates intermediate time-series feature engineering and forecasting workflow.
+This is kept as a featured project because it demonstrates solid time-series feature engineering.

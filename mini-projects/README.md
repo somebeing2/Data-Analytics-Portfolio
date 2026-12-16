@@ -1,10 +1,12 @@
 # Mini and Coursework Projects
 
-Smaller independent and guided projects included for completeness.
+Smaller independent and guided exercises. These are kept here for reference and are not the primary portfolio pieces.
 
-- DiviTrack Dividend Analytics: Streamlit app for dividend and TDS tracking.
-- FreedomCalc FIRE Simulator: Monte Carlo personal finance simulator.
-- Avocado Supply Chain Analysis: exploratory analysis of avocado and related prices.
-- Motorcycle Revenue Audit: SQL-based revenue review.
+## Contents
 
-See the original folders in the repository history or the top-level copies if still present. These are practice and coursework items, not the primary portfolio pieces.
+- dividend-analytics/ — DiviTrack Streamlit app for dividend and TDS tracking
+- fire-simulator/ — FreedomCalc Monte Carlo FIRE simulator
+- avocado-supply-chain/ — Exploratory analysis of avocado and related commodity prices
+- motorcycle-revenue-audit/ — SQL revenue audit exercise
+
+Each subfolder contains the original code and documentation. Large data files remain in the repository history if not fully copied here due to size.
