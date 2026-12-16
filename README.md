@@ -1,20 +1,30 @@
-# Data-Analytics-Portfolio
+# Professional Analytics and Data Science Portfolio
 
-Coursework and independent analytics projects completed during my MBA in Business Analytics at CHRIST (Deemed to be University), Bengaluru, and in my own time. The work focuses on SQL, Python, exploratory analysis and financial analytics.
+Collection of analytics, predictive modeling, business intelligence, and data engineering projects. Work completed during MBA in Business Analytics, internships, and independent study. Focus on translating business problems into measurable analytical solutions.
 
-| Folder | Project | Type |
-| --- | --- | --- |
-| 01_DiviTrack_Dividend_Analytics | DiviTrack: dividend income and TDS tracker (Streamlit) | Independent project |
-| 02_FreedomCalc_FIRE_Simulator | FreedomCalc: Monte Carlo FIRE simulator | Independent project |
-| Motorcycle-Revenue-Audit | Revenue audit using SQL | Coursework, guided exercise |
-| Avocado-Supply-Chain-Python | Supply and price analysis | Coursework, guided exercise |
-| Project_11_Industrial_Product_Demand_Forecasting_Completed.ipynb | Industrial product demand forecasting | ISI Kolkata Autumn Internship 2026 |
+## Projects
 
-Several notebooks are guided exercises completed as part of coursework. They are included for practice and reference, not presented as original end-to-end analyses.
+| Folder | Project | Type | Key Skills |
+| --- | --- | --- | --- |
+| 01_DiviTrack_Dividend_Analytics | Dividend income and TDS tracker | Independent Streamlit app | Python, pandas, finance |
+| 02_FreedomCalc_FIRE_Simulator | Monte Carlo FIRE simulator | Independent Streamlit app | Simulation, personal finance |
+| 03_telco_churn_prediction | End-to-end telecom customer churn prediction | Predictive ML + Streamlit | XGBoost, LightGBM, evaluation, pipelines |
+| 04_retail_analytics_dashboard | Retail sales BI dashboard | Analyst dashboard | Streamlit, Plotly, DuckDB SQL, KPIs |
+| 05_retail_data_pipeline | ETL and star schema pipeline | Data engineering | DuckDB, data quality, dimensional modeling |
+| 06_heroval_property_valuation | Digital property valuation and underwriting risk engine | Hackathon analytics (Hero Housing) | LightGBM, conformal prediction, geospatial, SHAP |
+| Motorcycle-Revenue-Audit | Revenue audit using SQL | Coursework | SQL |
+| Avocado-Supply-Chain-Python | Supply and price analysis | Coursework | Python, EDA |
+| Project_11_Industrial_Product_Demand_Forecasting_Completed.ipynb | Industrial demand forecasting | ISI Kolkata internship | Time series, Random Forest, MLP |
 
-## Tools
+Several items are guided exercises or coursework included for practice. Original end-to-end work is highlighted in the newer folders.
 
-Python, pandas, SQL, Streamlit, Jupyter Notebook.
+## How to Explore
+
+Each project folder contains its own README with problem statement, approach, results, and run instructions. Clone the repository and navigate into the folder of interest.
+
+## Tools and Skills
+
+Python (pandas, scikit-learn, XGBoost, LightGBM, Streamlit, DuckDB), SQL (advanced queries, star schema), model evaluation, business intelligence dashboards, data pipelines, feature engineering, explainability (SHAP), geospatial and conformal prediction techniques.
 
 ## Author
 
